@@ -58,5 +58,11 @@ Based on the exploratory findings:
 - Further improve the predictive model to increase its ability to identify customers likely to churn.
 - `Telco_Customer_Churn.ipynb` — Jupyter Notebook containing the analysis and model development.
 
+## Project Visualizations
+
+The visualizations below provide a graphical view of customer churn patterns identified during the exploratory data analysis.
+
+![Customer Churn Bar Plot and Box Plot](churn-barplot.png)
+
 ## Author
 Margaret Nsemo

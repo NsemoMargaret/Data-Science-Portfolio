@@ -28,15 +28,34 @@ This project explores customer churn in a telecommunications company. The aim is
 6. Model evaluation
 
 ## Key Findings
-*To be completed with the main findings from the analysis.*
+
+- The dataset contained 7,043 customer records and 21 original columns.
+- Approximately 26.54% of customers had churned, while 73.46% remained.
+- Customers who churned had an average tenure of approximately 18 months.
+- Customers who stayed had an average tenure of approximately 38 months.
+- The analysis revealed a noticeable difference in customer tenure between the two groups.
 
 ## Model Evaluation
-*To be completed with the model's evaluation results.*
+
+A Random Forest Classifier was trained using an 80/20 train-test split.
+
+Evaluation results:
+
+- Accuracy: 80.62%
+- Churn precision: 67%
+- Churn recall: 53%
+- Churn F1-score: 59%
+
+The model performed better at identifying customers who stayed than customers who churned. This indicates room for improvement, particularly in identifying potential churn cases.
 
 ## Business Recommendations
-*To be completed based on the findings.*
 
-## Project Files
+Based on the exploratory findings:
+
+- Prioritise customer retention during the early stages of the customer relationship.
+- Investigate factors contributing to shorter customer tenure.
+- Consider targeted retention strategies for customers showing signs of disengagement.
+- Further improve the predictive model to increase its ability to identify customers likely to churn.
 - `Telco_Customer_Churn.ipynb` — Jupyter Notebook containing the analysis and model development.
 
 ## Author

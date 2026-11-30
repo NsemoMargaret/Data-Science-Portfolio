@@ -15,8 +15,15 @@ I am a Data Science graduate interested in Data Analytics, Machine Learning, Art
 - AI & Automation
 
 ## Projects
+### Telco Customer Churn Analysis
+Exploratory data analysis and machine learning on a telecommunications customer dataset to investigate churn patterns and identify factors associated with customer attrition.
 
-Projects will be added here as I build and develop my portfolio.
+[View Project](./Telco-Customer-Churn/)
+
+### Lagos Food Delivery Analysis
+Exploratory data analysis of a Lagos food delivery dataset using Python, pandas, NumPy and data visualization.
+
+[View Project](./Lagos-Food-Delivery-Analysis/)
 
 ## Currently Learning
 
